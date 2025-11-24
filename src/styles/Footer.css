@@ -1,0 +1,18 @@
+.footer{
+
+    width: 100vw;
+   
+    height: 20vh;
+
+ align-items: center;
+    text-align: center;
+    background-color:#121619; ;
+    color: white;
+    padding-top: 3vh;
+   
+}
+.socialmedia{
+ display: flex;
+   justify-content: center;
+ gap: 5vw;
+}

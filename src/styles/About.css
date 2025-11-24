@@ -1,0 +1,11 @@
+.abouttop{
+    height: 80vh;
+    width: 100vw;
+}
+.aboutbottom h1{
+      text-align: center;
+}
+.aboutbottom p{
+    align-items: center;
+    font-size: large;
+}

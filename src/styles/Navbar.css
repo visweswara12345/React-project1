@@ -1,0 +1,31 @@
+
+
+
+
+
+.navbar {
+  
+display: flex;
+height: 20vh;
+width:100vw ;
+border: 1px solid red;
+justify-content: space-between;
+background-color: #121619;
+
+align-items: center;
+
+
+
+}
+.leftside{
+  margin-left: 2vw;
+  
+}
+.navbar img{
+  width: 70px;
+}
+.rightside{
+  margin-right:  2vw;
+  display: flex;
+  gap: 2vw;
+}
